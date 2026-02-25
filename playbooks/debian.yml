@@ -1,6 +1,6 @@
 ---
 - name: Setup Debian based OS
-  hosts: local
+  hosts: workstations
   vars:
     user: "{{ ansible_user | default(lookup('env', 'USER'), True) }}"
   roles:

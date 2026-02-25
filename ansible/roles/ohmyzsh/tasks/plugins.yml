@@ -20,6 +20,7 @@
       ansible.builtin.git:
         repo: https://github.com/zsh-users/zsh-syntax-highlighting.git
         dest: "{{ ansible_user_dir }}/.oh-my-zsh/custom/plugins/zsh-syntax-highlighting"
+        version: master
         depth: 1
       when:
         - ansible_env.container is defined
@@ -68,6 +69,7 @@
       ansible.builtin.git:
         repo: https://github.com/zsh-users/zsh-autosuggestions.git
         dest: "{{ ansible_user_dir }}/.oh-my-zsh/custom/plugins/zsh-autosuggestions"
+        version: master
         depth: 1
       when:
         - ansible_env.container is defined
